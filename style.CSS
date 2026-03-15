@@ -1,0 +1,17 @@
+
+body{font-family:Arial;margin:0;background:#d1eaaa}
+header{background:#111;color:#bcf1f5;padding:15px}
+.h1 { animation: bounce 1.5s infinite; }
+@keyframes bounce {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-40px); }
+}
+nav a{color:rgb(243, 221, 155);margin:0 10px;text-decoration:none}
+.hero{text-align:center;padding:80px;background:#741071;color:white}
+.btn{background:rgb(241, 149, 149);color:#efeeef;padding:10px 20px;text-decoration:none}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;padding:30px}
+.card{background:rgb(130, 208, 218);padding:15px;border-radius:10px;text-align:center}
+.card img{width:100%;border-radius:10px}
+.cart,.contact{text-align:center;padding:40px}
+input,textarea,button{display:block;margin:10px auto;padding:10px;width:250px}
+button{background:#c3cef0;color:rgb(246, 174, 247);border:none}
